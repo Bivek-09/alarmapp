@@ -1,0 +1,835 @@
+[
+  {
+    "question": "Which planet is known for its prominent rings?",
+    "questionNe": "कुन ग्रह आफ्नो स्पष्ट घेराहरूका लागि प्रसिद्ध छ?",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Venus",
+      "Mercury"
+    ],
+    "optionsNe": [
+      "मंगल",
+      "शनि",
+      "शुक्र",
+      "बुध"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who invented the telephone?",
+    "questionNe": "टेलिफोन कसले आविष्कार गरे?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "James Watt"
+    ],
+    "optionsNe": [
+      "थोमस एडिसन",
+      "अलेक्जेन्डर ग्राहम बेल",
+      "निकोला टेस्ला",
+      "जेम्स वाट"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the largest continent by area?",
+    "questionNe": "क्षेत्रफलका आधारमा सबैभन्दा ठूलो महादेश कुन हो?",
+    "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "optionsNe": [
+      "अफ्रिका",
+      "युरोप",
+      "एशिया",
+      "उत्तर अमेरिका"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which country hosted the 2016 Summer Olympics?",
+    "questionNe": "२०१६ को ग्रीष्मकालीन ओलम्पिक कुन देशले आयोजना गरेको थियो?",
+    "options": [
+      "China",
+      "Brazil",
+      "Japan",
+      "Russia"
+    ],
+    "optionsNe": [
+      "चीन",
+      "ब्राजिल",
+      "जापान",
+      "रुस"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the capital of Egypt?",
+    "questionNe": "इजिप्टको राजधानी के हो?",
+    "options": [
+      "Alexandria",
+      "Cairo",
+      "Giza",
+      "Luxor"
+    ],
+    "optionsNe": [
+      "अलेक्जान्ड्रिया",
+      "काइरो",
+      "गिजा",
+      "लक्सर"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which scientist discovered gravity after observing a falling apple?",
+    "questionNe": "झरेको स्याउ देखेर गुरुत्वाकर्षणको सिद्धान्त विकास गर्ने वैज्ञानिक को थिए?",
+    "options": [
+      "Einstein",
+      "Newton",
+      "Galileo",
+      "Tesla"
+    ],
+    "optionsNe": [
+      "आइन्स्टाइन",
+      "न्युटन",
+      "ग्यालिलियो",
+      "टेस्ला"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the currency of the United Kingdom?",
+    "questionNe": "बेलायतको मुद्रा के हो?",
+    "options": [
+      "Euro",
+      "Dollar",
+      "Pound Sterling",
+      "Yen"
+    ],
+    "optionsNe": [
+      "युरो",
+      "डलर",
+      "पाउन्ड स्टर्लिङ",
+      "येन"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which ocean is located between Africa and Australia?",
+    "questionNe": "अफ्रिका र अस्ट्रेलियाको बीचमा कुन महासागर छ?",
+    "options": [
+      "Atlantic",
+      "Pacific",
+      "Indian",
+      "Arctic"
+    ],
+    "optionsNe": [
+      "एटलान्टिक",
+      "प्रशान्त",
+      "हिन्द",
+      "आर्कटिक"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who wrote 'The Adventures of Tom Sawyer'?",
+    "questionNe": "'द एडभेन्चर्स अफ टम सयर' कसले लेखे?",
+    "options": [
+      "Mark Twain",
+      "Charles Dickens",
+      "J.K. Rowling",
+      "Jane Austen"
+    ],
+    "optionsNe": [
+      "मार्क ट्वेन",
+      "चार्ल्स डिकेन्स",
+      "जे.के. रोलिङ",
+      "जेन अस्टिन"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the tallest mountain in North America?",
+    "questionNe": "उत्तर अमेरिकाको सबैभन्दा अग्लो हिमाल कुन हो?",
+    "options": [
+      "Mount Logan",
+      "Denali",
+      "Mount Elbert",
+      "Mount Whitney"
+    ],
+    "optionsNe": [
+      "माउन्ट लोगन",
+      "डेनाली",
+      "माउन्ट एल्बर्ट",
+      "माउन्ट ह्विट्नी"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which country is famous for the Great Wall?",
+    "questionNe": "महान पर्खालका लागि प्रसिद्ध देश कुन हो?",
+    "options": [
+      "Japan",
+      "India",
+      "China",
+      "Mongolia"
+    ],
+    "optionsNe": [
+      "जापान",
+      "भारत",
+      "चीन",
+      "मंगोलिया"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the chemical symbol for Silver?",
+    "questionNe": "चाँदीको रासायनिक संकेत के हो?",
+    "options": [
+      "Si",
+      "Ag",
+      "Au",
+      "Sr"
+    ],
+    "optionsNe": [
+      "Si",
+      "Ag",
+      "Au",
+      "Sr"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the first person to step on the Moon?",
+    "questionNe": "चन्द्रमामा पाइला टेक्ने पहिलो व्यक्ति को थिए?",
+    "options": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "optionsNe": [
+      "बज एल्ड्रिन",
+      "नील आर्मस्ट्रङ",
+      "युरी गागारिन",
+      "जोन ग्लेन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "questionNe": "उदाउँदो सूर्यको देश भनेर कुन देशलाई चिनिन्छ?",
+    "options": [
+      "China",
+      "Japan",
+      "Thailand",
+      "Korea"
+    ],
+    "optionsNe": [
+      "चीन",
+      "जापान",
+      "थाइल्याण्ड",
+      "कोरिया"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the largest island in the world?",
+    "questionNe": "संसारको सबैभन्दा ठूलो टापु कुन हो?",
+    "options": [
+      "Greenland",
+      "Madagascar",
+      "Borneo",
+      "New Guinea"
+    ],
+    "optionsNe": [
+      "ग्रीनल्याण्ड",
+      "माडागास्कर",
+      "बोर्नियो",
+      "न्यू गिनी"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which instrument has 88 keys?",
+    "questionNe": "८८ वटा कुञ्जी भएको वाद्ययन्त्र कुन हो?",
+    "options": [
+      "Guitar",
+      "Violin",
+      "Piano",
+      "Drum"
+    ],
+    "optionsNe": [
+      "गिटार",
+      "भायोलिन",
+      "पियानो",
+      "ड्रम"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the capital of South Korea?",
+    "questionNe": "दक्षिण कोरियाको राजधानी के हो?",
+    "options": [
+      "Busan",
+      "Incheon",
+      "Seoul",
+      "Daegu"
+    ],
+    "optionsNe": [
+      "बुसान",
+      "इन्चन",
+      "सियोल",
+      "डेगु"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which scientist developed the laws of planetary motion?",
+    "questionNe": "ग्रहहरूको गति सम्बन्धी नियम कसले विकास गरे?",
+    "options": [
+      "Kepler",
+      "Newton",
+      "Einstein",
+      "Copernicus"
+    ],
+    "optionsNe": [
+      "केप्लर",
+      "न्युटन",
+      "आइन्स्टाइन",
+      "कोपरनिकस"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the deepest ocean in the world?",
+    "questionNe": "संसारको सबैभन्दा गहिरो महासागर कुन हो?",
+    "options": [
+      "Indian",
+      "Atlantic",
+      "Pacific",
+      "Arctic"
+    ],
+    "optionsNe": [
+      "हिन्द",
+      "एटलान्टिक",
+      "प्रशान्त",
+      "आर्कटिक"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which country is home to the Eiffel Tower?",
+    "questionNe": "एफिल टावर कुन देशमा छ?",
+    "options": [
+      "Italy",
+      "France",
+      "Spain",
+      "Germany"
+    ],
+    "optionsNe": [
+      "इटाली",
+      "फ्रान्स",
+      "स्पेन",
+      "जर्मनी"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who discovered penicillin?",
+    "questionNe": "पेनिसिलिन कसले पत्ता लगाए?",
+    "options": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Marie Curie",
+      "Darwin"
+    ],
+    "optionsNe": [
+      "लुई पाश्चर",
+      "अलेक्जेन्डर फ्लेमिङ",
+      "मेरी क्युरी",
+      "डार्विन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the capital of Argentina?",
+    "questionNe": "अर्जेन्टिनाको राजधानी के हो?",
+    "options": [
+      "Lima",
+      "Santiago",
+      "Buenos Aires",
+      "Montevideo"
+    ],
+    "optionsNe": [
+      "लिमा",
+      "सान्टियागो",
+      "ब्युनोस आयर्स",
+      "मोन्टेभिडियो"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which planet is called Earth's twin?",
+    "questionNe": "पृथ्वीको जुम्ल्याहा ग्रह भनेर कुन ग्रहलाई भनिन्छ?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
+    "optionsNe": [
+      "मंगल",
+      "शुक्र",
+      "बुध",
+      "बृहस्पति"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the SI unit of energy?",
+    "questionNe": "ऊर्जाको SI एकाइ के हो?",
+    "options": [
+      "Watt",
+      "Newton",
+      "Joule",
+      "Pascal"
+    ],
+    "optionsNe": [
+      "वाट",
+      "न्युटन",
+      "जुल",
+      "पास्कल"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which country has the city of Venice?",
+    "questionNe": "भेनिस शहर कुन देशमा पर्छ?",
+    "options": [
+      "France",
+      "Italy",
+      "Spain",
+      "Portugal"
+    ],
+    "optionsNe": [
+      "फ्रान्स",
+      "इटाली",
+      "स्पेन",
+      "पोर्चुगल"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who invented the light bulb?",
+    "questionNe": "बत्ती (Light Bulb) कसले आविष्कार गरे?",
+    "options": [
+      "Edison",
+      "Bell",
+      "Tesla",
+      "Newton"
+    ],
+    "optionsNe": [
+      "एडिसन",
+      "बेल",
+      "टेस्ला",
+      "न्युटन"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the capital of Turkey?",
+    "questionNe": "टर्कीको राजधानी के हो?",
+    "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
+    ],
+    "optionsNe": [
+      "इस्तानबुल",
+      "अन्कारा",
+      "इज्मिर",
+      "बुर्सा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which continent contains the Amazon Rainforest?",
+    "questionNe": "अमेजन वर्षावन कुन महादेशमा अवस्थित छ?",
+    "options": [
+      "Africa",
+      "Asia",
+      "South America",
+      "Australia"
+    ],
+    "optionsNe": [
+      "अफ्रिका",
+      "एशिया",
+      "दक्षिण अमेरिका",
+      "अस्ट्रेलिया"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the largest species of shark?",
+    "questionNe": "सबैभन्दा ठूलो शार्क प्रजाति कुन हो?",
+    "options": [
+      "Great White",
+      "Hammerhead",
+      "Whale Shark",
+      "Tiger Shark"
+    ],
+    "optionsNe": [
+      "ग्रेट ह्वाइट",
+      "ह्यामरहेड",
+      "ह्वेल शार्क",
+      "टाइगर शार्क"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who composed the Fifth Symphony?",
+    "questionNe": "पाँचौं सिम्फनी कसले रचना गरेका थिए?",
+    "options": [
+      "Mozart",
+      "Beethoven",
+      "Bach",
+      "Chopin"
+    ],
+    "optionsNe": [
+      "मोजार्ट",
+      "बेथोभेन",
+      "बाख",
+      "चोपिन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the capital of Switzerland?",
+    "questionNe": "स्विट्जरल्याण्डको राजधानी के हो?",
+    "options": [
+      "Zurich",
+      "Geneva",
+      "Bern",
+      "Basel"
+    ],
+    "optionsNe": [
+      "जुरिख",
+      "जेनेभा",
+      "बर्न",
+      "बासेल"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which bird is the national bird of the United States?",
+    "questionNe": "अमेरिकाको राष्ट्रिय चरा कुन हो?",
+    "options": [
+      "Falcon",
+      "Eagle",
+      "Bald Eagle",
+      "Hawk"
+    ],
+    "optionsNe": [
+      "बाज",
+      "ईगल",
+      "बाल्ड ईगल",
+      "हक"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the largest desert in Asia?",
+    "questionNe": "एशियाको सबैभन्दा ठूलो मरुभूमि कुन हो?",
+    "options": [
+      "Thar",
+      "Arabian",
+      "Gobi",
+      "Karakum"
+    ],
+    "optionsNe": [
+      "थार",
+      "अरबियन",
+      "गोबी",
+      "काराकुम"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who discovered America in 1492?",
+    "questionNe": "१४९२ मा अमेरिका पत्ता लगाउने व्यक्ति को थिए?",
+    "options": [
+      "Magellan",
+      "Columbus",
+      "Cook",
+      "Vespucci"
+    ],
+    "optionsNe": [
+      "म्यागेलन",
+      "कोलम्बस",
+      "कुक",
+      "भेस्पुची"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the capital of Norway?",
+    "questionNe": "नर्वेको राजधानी के हो?",
+    "options": [
+      "Stockholm",
+      "Oslo",
+      "Helsinki",
+      "Copenhagen"
+    ],
+    "optionsNe": [
+      "स्टकहोम",
+      "ओस्लो",
+      "हेलसिन्की",
+      "कोपेनहेगन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which scientist proposed the heliocentric model?",
+    "questionNe": "सूर्य केन्द्रित सौर्यमण्डलको सिद्धान्त कसले प्रस्ताव गरे?",
+    "options": [
+      "Galileo",
+      "Copernicus",
+      "Kepler",
+      "Newton"
+    ],
+    "optionsNe": [
+      "ग्यालिलियो",
+      "कोपरनिकस",
+      "केप्लर",
+      "न्युटन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the national currency of India?",
+    "questionNe": "भारतको राष्ट्रिय मुद्रा के हो?",
+    "options": [
+      "Taka",
+      "Rupee",
+      "Ringgit",
+      "Yuan"
+    ],
+    "optionsNe": [
+      "टका",
+      "रुपैयाँ",
+      "रिङ्गिट",
+      "युआन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which country is famous for maple syrup?",
+    "questionNe": "मेपल सिरपका लागि प्रसिद्ध देश कुन हो?",
+    "options": [
+      "Canada",
+      "USA",
+      "Sweden",
+      "Finland"
+    ],
+    "optionsNe": [
+      "क्यानडा",
+      "अमेरिका",
+      "स्विडेन",
+      "फिनल्याण्ड"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the largest volcano in the solar system?",
+    "questionNe": "सौर्यमण्डलको सबैभन्दा ठूलो ज्वालामुखी कुन हो?",
+    "options": [
+      "Etna",
+      "Olympus Mons",
+      "Fuji",
+      "Vesuvius"
+    ],
+    "optionsNe": [
+      "एटना",
+      "ओलम्पस मोन्स",
+      "फुजी",
+      "भेसुभियस"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who wrote 'The Hobbit'?",
+    "questionNe": "'द होबिट' पुस्तकका लेखक को हुन्?",
+    "options": [
+      "C.S. Lewis",
+      "J.R.R. Tolkien",
+      "George Orwell",
+      "Rowling"
+    ],
+    "optionsNe": [
+      "सी.एस. लुईस",
+      "जे.आर.आर. टोल्किन",
+      "जर्ज अर्वेल",
+      "रोलिङ"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the capital of New Zealand?",
+    "questionNe": "न्युजिल्याण्डको राजधानी के हो?",
+    "options": [
+      "Auckland",
+      "Christchurch",
+      "Wellington",
+      "Hamilton"
+    ],
+    "optionsNe": [
+      "अकल्याण्ड",
+      "क्राइस्टचर्च",
+      "वेलिङ्टन",
+      "ह्यामिल्टन"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which sea separates Europe and Africa?",
+    "questionNe": "युरोप र अफ्रिकालाई छुट्याउने समुद्र कुन हो?",
+    "options": [
+      "Black Sea",
+      "Mediterranean Sea",
+      "Red Sea",
+      "Arabian Sea"
+    ],
+    "optionsNe": [
+      "कालो समुद्र",
+      "भूमध्यसागर",
+      "रातो समुद्र",
+      "अरब सागर"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the chemical symbol for Potassium?",
+    "questionNe": "पोटासियमको रासायनिक संकेत के हो?",
+    "options": [
+      "P",
+      "Po",
+      "K",
+      "Pt"
+    ],
+    "optionsNe": [
+      "P",
+      "Po",
+      "K",
+      "Pt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who painted 'The Starry Night'?",
+    "questionNe": "'द स्टार्री नाइट' चित्र कसले बनाएका थिए?",
+    "options": [
+      "Picasso",
+      "Van Gogh",
+      "Da Vinci",
+      "Monet"
+    ],
+    "optionsNe": [
+      "पिकासो",
+      "भान गग",
+      "दा भिन्ची",
+      "मोनेट"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the capital of Thailand?",
+    "questionNe": "थाइल्याण्डको राजधानी के हो?",
+    "options": [
+      "Phuket",
+      "Bangkok",
+      "Chiang Mai",
+      "Pattaya"
+    ],
+    "optionsNe": [
+      "फुकेट",
+      "बैंकक",
+      "चियाङ माई",
+      "पटाया"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which country is known for the Taj Mahal?",
+    "questionNe": "ताजमहलका लागि प्रसिद्ध देश कुन हो?",
+    "options": [
+      "Pakistan",
+      "India",
+      "Iran",
+      "Turkey"
+    ],
+    "optionsNe": [
+      "पाकिस्तान",
+      "भारत",
+      "इरान",
+      "टर्की"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the largest freshwater lake by surface area?",
+    "questionNe": "क्षेत्रफलका आधारमा सबैभन्दा ठूलो ताजा पानीको ताल कुन हो?",
+    "options": [
+      "Lake Victoria",
+      "Lake Superior",
+      "Lake Baikal",
+      "Lake Tanganyika"
+    ],
+    "optionsNe": [
+      "भिक्टोरिया ताल",
+      "सुपेरियर ताल",
+      "बैकाल ताल",
+      "टाङ्गानिका ताल"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who invented the airplane?",
+    "questionNe": "हवाईजहाज कसले आविष्कार गरे?",
+    "options": [
+      "Wright Brothers",
+      "Bell",
+      "Tesla",
+      "Edison"
+    ],
+    "optionsNe": [
+      "राइट दाजुभाइ",
+      "बेल",
+      "टेस्ला",
+      "एडिसन"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the capital of Finland?",
+    "questionNe": "फिनल्याण्डको राजधानी के हो?",
+    "options": [
+      "Oslo",
+      "Helsinki",
+      "Stockholm",
+      "Reykjavik"
+    ],
+    "optionsNe": [
+      "ओस्लो",
+      "हेलसिन्की",
+      "स्टकहोम",
+      "रेक्याभिक"
+    ],
+    "correctIndex": 1
+  }
+]

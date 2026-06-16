@@ -1,0 +1,835 @@
+[
+  {
+    "question": "What is the capital of Japan?",
+    "questionNe": "जापानको राजधानी के हो?",
+    "options": [
+      "Osaka",
+      "Kyoto",
+      "Tokyo",
+      "Nagoya"
+    ],
+    "optionsNe": [
+      "ओसाका",
+      "क्योटो",
+      "टोकियो",
+      "नागोया"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "How many continents are there on Earth?",
+    "questionNe": "पृथ्वीमा कति वटा महादेश छन्?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "optionsNe": [
+      "५",
+      "६",
+      "७",
+      "८"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which animal is the largest land animal?",
+    "questionNe": "सबैभन्दा ठूलो स्थल जनावर कुन हो?",
+    "options": [
+      "Giraffe",
+      "Elephant",
+      "Rhino",
+      "Hippo"
+    ],
+    "optionsNe": [
+      "जिराफ",
+      "हात्ती",
+      "गैंडा",
+      "दरियाई घोडा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which color is made by mixing red and yellow?",
+    "questionNe": "रातो र पहेंलो मिसाउँदा कुन रङ बन्छ?",
+    "options": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Blue"
+    ],
+    "optionsNe": [
+      "हरियो",
+      "बैजनी",
+      "सुन्तला",
+      "निलो"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "How many hours are in a day?",
+    "questionNe": "एक दिनमा कति घण्टा हुन्छन्?",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "optionsNe": [
+      "१२",
+      "२४",
+      "३६",
+      "४८"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which is the largest planet in our solar system?",
+    "questionNe": "हाम्रो सौर्यमण्डलको सबैभन्दा ठूलो ग्रह कुन हो?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "optionsNe": [
+      "पृथ्वी",
+      "मंगल",
+      "बृहस्पति",
+      "शनि"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What do bees make?",
+    "questionNe": "मौरीले के बनाउँछ?",
+    "options": [
+      "Milk",
+      "Honey",
+      "Butter",
+      "Cheese"
+    ],
+    "optionsNe": [
+      "दूध",
+      "मह",
+      "मक्खन",
+      "चिज"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which bird cannot fly?",
+    "questionNe": "कुन चरा उड्न सक्दैन?",
+    "options": [
+      "Eagle",
+      "Parrot",
+      "Penguin",
+      "Crow"
+    ],
+    "optionsNe": [
+      "गरुड",
+      "सुगा",
+      "पेन्गुइन",
+      "काग"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the freezing point of water in Celsius?",
+    "questionNe": "सेल्सियसमा पानी जम्ने तापक्रम कति हो?",
+    "options": [
+      "0°C",
+      "10°C",
+      "50°C",
+      "100°C"
+    ],
+    "optionsNe": [
+      "०°C",
+      "१०°C",
+      "५०°C",
+      "१००°C"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which month comes after June?",
+    "questionNe": "जुनपछि कुन महिना आउँछ?",
+    "options": [
+      "May",
+      "July",
+      "August",
+      "September"
+    ],
+    "optionsNe": [
+      "मे",
+      "जुलाई",
+      "अगस्ट",
+      "सेप्टेम्बर"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many legs does a spider have?",
+    "questionNe": "माकुराको कति वटा खुट्टा हुन्छन्?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "optionsNe": [
+      "६",
+      "८",
+      "१०",
+      "१२"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the national animal of Nepal?",
+    "questionNe": "नेपालको राष्ट्रिय जनावर कुन हो?",
+    "options": [
+      "Tiger",
+      "Cow",
+      "Elephant",
+      "Yak"
+    ],
+    "optionsNe": [
+      "बाघ",
+      "गाई",
+      "हात्ती",
+      "याक"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which shape has three sides?",
+    "questionNe": "तीन वटा भुजा भएको आकार कुन हो?",
+    "options": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Rectangle"
+    ],
+    "optionsNe": [
+      "वर्ग",
+      "त्रिभुज",
+      "वृत्त",
+      "आयत"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which gas do humans breathe in?",
+    "questionNe": "मानिसले कुन ग्यास सासद्वारा लिन्छन्?",
+    "options": [
+      "Carbon Dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+    ],
+    "optionsNe": [
+      "कार्बन डाइअक्साइड",
+      "अक्सिजन",
+      "नाइट्रोजन",
+      "हिलियम"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many days are there in a week?",
+    "questionNe": "एक हप्तामा कति दिन हुन्छन्?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "optionsNe": [
+      "५",
+      "६",
+      "७",
+      "८"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which is the tallest animal in the world?",
+    "questionNe": "संसारको सबैभन्दा अग्लो जनावर कुन हो?",
+    "options": [
+      "Elephant",
+      "Horse",
+      "Camel",
+      "Giraffe"
+    ],
+    "optionsNe": [
+      "हात्ती",
+      "घोडा",
+      "ऊँट",
+      "जिराफ"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Which planet do we live on?",
+    "questionNe": "हामी कुन ग्रहमा बस्छौं?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "optionsNe": [
+      "मंगल",
+      "पृथ्वी",
+      "शुक्र",
+      "बुध"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many fingers are on two hands?",
+    "questionNe": "दुई हातमा जम्मा कति औंला हुन्छन्?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "optionsNe": [
+      "८",
+      "१०",
+      "१२",
+      "१४"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which fruit is yellow and curved?",
+    "questionNe": "पहेंलो र बाङ्गो हुने फल कुन हो?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Orange",
+      "Grapes"
+    ],
+    "optionsNe": [
+      "स्याउ",
+      "केरा",
+      "सुन्तला",
+      "अंगुर"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the opposite of hot?",
+    "questionNe": "तातोको विपरीत शब्द के हो?",
+    "options": [
+      "Warm",
+      "Cold",
+      "Dry",
+      "Wet"
+    ],
+    "optionsNe": [
+      "न्यानो",
+      "चिसो",
+      "सुख्खा",
+      "भिजेको"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which season comes after spring?",
+    "questionNe": "वसन्त ऋतुपछि कुन ऋतु आउँछ?",
+    "options": [
+      "Winter",
+      "Autumn",
+      "Summer",
+      "Monsoon"
+    ],
+    "optionsNe": [
+      "जाडो",
+      "शरद",
+      "गर्मी",
+      "वर्षा"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "How many months are there in a year?",
+    "questionNe": "एक वर्षमा कति महिना हुन्छन्?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "optionsNe": [
+      "१०",
+      "११",
+      "१२",
+      "१३"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which animal gives us wool?",
+    "questionNe": "हामीलाई ऊन दिने जनावर कुन हो?",
+    "options": [
+      "Cow",
+      "Sheep",
+      "Horse",
+      "Goat"
+    ],
+    "optionsNe": [
+      "गाई",
+      "भेडा",
+      "घोडा",
+      "बाख्रा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is 5 + 5?",
+    "questionNe": "५ + ५ कति हुन्छ?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "optionsNe": [
+      "८",
+      "९",
+      "१०",
+      "११"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which star gives light to Earth?",
+    "questionNe": "पृथ्वीलाई प्रकाश दिने तारा कुन हो?",
+    "options": [
+      "Moon",
+      "Sun",
+      "Mars",
+      "Venus"
+    ],
+    "optionsNe": [
+      "चन्द्रमा",
+      "सूर्य",
+      "मंगल",
+      "शुक्र"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the color of grass?",
+    "questionNe": "घाँसको रङ के हो?",
+    "options": [
+      "Blue",
+      "Red",
+      "Green",
+      "Yellow"
+    ],
+    "optionsNe": [
+      "निलो",
+      "रातो",
+      "हरियो",
+      "पहेंलो"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which animal is known for carrying its house on its back?",
+    "questionNe": "आफ्नो घर ढाडमा बोकेर हिँड्ने जनावर कुन हो?",
+    "options": [
+      "Rabbit",
+      "Snail",
+      "Cat",
+      "Dog"
+    ],
+    "optionsNe": [
+      "खरायो",
+      "घोंघा",
+      "बिरालो",
+      "कुकुर"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the first month of the year?",
+    "questionNe": "वर्षको पहिलो महिना कुन हो?",
+    "options": [
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "optionsNe": [
+      "डिसेम्बर",
+      "जनवरी",
+      "फेब्रुअरी",
+      "मार्च"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many eyes does a normal human have?",
+    "questionNe": "सामान्य मानिसका कति आँखा हुन्छन्?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "optionsNe": [
+      "१",
+      "२",
+      "३",
+      "४"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which animal is known for barking?",
+    "questionNe": "भुक्ने जनावर कुन हो?",
+    "options": [
+      "Cat",
+      "Dog",
+      "Cow",
+      "Goat"
+    ],
+    "optionsNe": [
+      "बिरालो",
+      "कुकुर",
+      "गाई",
+      "बाख्रा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What do plants need to make food?",
+    "questionNe": "बिरुवाले खाना बनाउन के चाहिन्छ?",
+    "options": [
+      "Sunlight",
+      "Plastic",
+      "Stone",
+      "Metal"
+    ],
+    "optionsNe": [
+      "घामको प्रकाश",
+      "प्लास्टिक",
+      "ढुंगा",
+      "धातु"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which is the fastest land animal?",
+    "questionNe": "सबैभन्दा छिटो दौडने स्थल जनावर कुन हो?",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Cheetah",
+      "Horse"
+    ],
+    "optionsNe": [
+      "सिंह",
+      "बाघ",
+      "चितुवा",
+      "घोडा"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the shape of a ball?",
+    "questionNe": "बलको आकार कस्तो हुन्छ?",
+    "options": [
+      "Square",
+      "Triangle",
+      "Round",
+      "Rectangle"
+    ],
+    "optionsNe": [
+      "वर्ग",
+      "त्रिभुज",
+      "गोलो",
+      "आयत"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which body part is used for hearing?",
+    "questionNe": "सुन्नका लागि कुन अंग प्रयोग हुन्छ?",
+    "options": [
+      "Eye",
+      "Ear",
+      "Nose",
+      "Hand"
+    ],
+    "optionsNe": [
+      "आँखा",
+      "कान",
+      "नाक",
+      "हात"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many colors are in a rainbow?",
+    "questionNe": "इन्द्रेणीमा कति रङ हुन्छन्?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "optionsNe": [
+      "५",
+      "६",
+      "७",
+      "८"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which animal lives in water?",
+    "questionNe": "पानीमा बस्ने जनावर कुन हो?",
+    "options": [
+      "Fish",
+      "Cat",
+      "Horse",
+      "Dog"
+    ],
+    "optionsNe": [
+      "माछा",
+      "बिरालो",
+      "घोडा",
+      "कुकुर"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is 10 minus 3?",
+    "questionNe": "१० बाट ३ घटाउँदा कति हुन्छ?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "optionsNe": [
+      "६",
+      "७",
+      "८",
+      "९"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which season is usually the coldest?",
+    "questionNe": "सामान्यतया सबैभन्दा चिसो ऋतु कुन हो?",
+    "options": [
+      "Summer",
+      "Spring",
+      "Winter",
+      "Autumn"
+    ],
+    "optionsNe": [
+      "गर्मी",
+      "वसन्त",
+      "जाडो",
+      "शरद"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What do cows drink?",
+    "questionNe": "गाईले के पिउँछ?",
+    "options": [
+      "Milk",
+      "Juice",
+      "Water",
+      "Tea"
+    ],
+    "optionsNe": [
+      "दूध",
+      "जुस",
+      "पानी",
+      "चिया"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which hand is usually used for writing by most people?",
+    "questionNe": "धेरै मानिसले लेख्न कुन हात प्रयोग गर्छन्?",
+    "options": [
+      "Left",
+      "Right",
+      "Both",
+      "Neither"
+    ],
+    "optionsNe": [
+      "देब्रे",
+      "दाहिने",
+      "दुवै",
+      "कुनै पनि होइन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the baby of a dog called?",
+    "questionNe": "कुकुरको बच्चालाई के भनिन्छ?",
+    "options": [
+      "Kitten",
+      "Puppy",
+      "Calf",
+      "Foal"
+    ],
+    "optionsNe": [
+      "बिरालोको बच्चा",
+      "कुकुरको बच्चा",
+      "बाछो",
+      "घोडाको बच्चा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which fruit keeps the doctor away according to a famous saying?",
+    "questionNe": "प्रसिद्ध भनाइ अनुसार कुन फलले डाक्टर टाढा राख्छ?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Orange",
+      "Mango"
+    ],
+    "optionsNe": [
+      "स्याउ",
+      "केरा",
+      "सुन्तला",
+      "आँप"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "How many wheels does a bicycle have?",
+    "questionNe": "साइकलमा कति पाङ्ग्रा हुन्छन्?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "optionsNe": [
+      "१",
+      "२",
+      "३",
+      "४"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which animal says 'meow'?",
+    "questionNe": "'म्याऊँ' भन्ने जनावर कुन हो?",
+    "options": [
+      "Dog",
+      "Cat",
+      "Cow",
+      "Goat"
+    ],
+    "optionsNe": [
+      "कुकुर",
+      "बिरालो",
+      "गाई",
+      "बाख्रा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the main language spoken in Nepal?",
+    "questionNe": "नेपालमा मुख्य रूपमा बोलिने भाषा कुन हो?",
+    "options": [
+      "Hindi",
+      "English",
+      "Nepali",
+      "Chinese"
+    ],
+    "optionsNe": [
+      "हिन्दी",
+      "अंग्रेजी",
+      "नेपाली",
+      "चिनियाँ"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which is the smallest planet in the solar system?",
+    "questionNe": "सौर्यमण्डलको सबैभन्दा सानो ग्रह कुन हो?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "optionsNe": [
+      "बुध",
+      "मंगल",
+      "शुक्र",
+      "पृथ्वी"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the color of the sky on a clear day?",
+    "questionNe": "सफा दिनमा आकाशको रङ कस्तो हुन्छ?",
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Yellow"
+    ],
+    "optionsNe": [
+      "निलो",
+      "हरियो",
+      "रातो",
+      "पहेंलो"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which insect glows at night?",
+    "questionNe": "रातमा चम्किने कीरा कुन हो?",
+    "options": [
+      "Ant",
+      "Bee",
+      "Firefly",
+      "Butterfly"
+    ],
+    "optionsNe": [
+      "कमिला",
+      "मौरी",
+      "जुगनु",
+      "पुतली"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "How many sides does a square have?",
+    "questionNe": "वर्गका कति भुजा हुन्छन्?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "optionsNe": [
+      "३",
+      "४",
+      "५",
+      "६"
+    ],
+    "correctIndex": 1
+  }
+]

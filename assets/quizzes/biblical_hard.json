@@ -1,0 +1,852 @@
+[
+  {
+    "question": "Who was the mother of Samuel?",
+    "questionNe": "शमूएलकी आमा को थिइन्?",
+    "options": [
+      "Hannah",
+      "Ruth",
+      "Abigail",
+      "Miriam"
+    ],
+    "optionsNe": [
+      "हन्ना",
+      "रूथ",
+      "अबीगैल",
+      "मिरियम"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was the name of Abraham's nephew?",
+    "questionNe": "अब्राहामका भतिजाको नाम के थियो?",
+    "options": [
+      "Lot",
+      "Laban",
+      "Isaac",
+      "Esau"
+    ],
+    "optionsNe": [
+      "लूत",
+      "लाबान",
+      "इसहाक",
+      "एसाव"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who interpreted Pharaoh's dreams?",
+    "questionNe": "फारोका सपनाको अर्थ कसले बताए?",
+    "options": [
+      "Joseph",
+      "Daniel",
+      "Moses",
+      "Aaron"
+    ],
+    "optionsNe": [
+      "यूसुफ",
+      "दानियल",
+      "मोशा",
+      "हारून"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "How old was Methuselah when he died?",
+    "questionNe": "मतूशेलहको मृत्यु हुँदा उनको उमेर कति थियो?",
+    "options": [
+      "930",
+      "969",
+      "950",
+      "912"
+    ],
+    "optionsNe": [
+      "९३०",
+      "९६९",
+      "९५०",
+      "९१२"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the father of John the Baptist?",
+    "questionNe": "बप्तिस्मा दिने यूहन्नाका पिता को थिए?",
+    "options": [
+      "Zechariah",
+      "Joseph",
+      "Eli",
+      "Joachim"
+    ],
+    "optionsNe": [
+      "जकरिया",
+      "यूसुफ",
+      "एली",
+      "योआकिम"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which prophet succeeded Elijah?",
+    "questionNe": "एलियापछि कुन भविष्यवक्ता आए?",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Elisha",
+      "Ezekiel"
+    ],
+    "optionsNe": [
+      "यशैया",
+      "यर्मिया",
+      "एलीशा",
+      "इजकिएल"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What was the name of Moses' sister?",
+    "questionNe": "मोशाकी दिदीको नाम के थियो?",
+    "options": [
+      "Deborah",
+      "Miriam",
+      "Hannah",
+      "Naomi"
+    ],
+    "optionsNe": [
+      "देबोरा",
+      "मिरियम",
+      "हन्ना",
+      "नाओमी"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who killed Sisera with a tent peg?",
+    "questionNe": "सिसेरालाई पालको खुट्टाले कसले मारे?",
+    "options": [
+      "Jael",
+      "Deborah",
+      "Ruth",
+      "Esther"
+    ],
+    "optionsNe": [
+      "याएल",
+      "देबोरा",
+      "रूथ",
+      "एस्तर"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which king saw the handwriting on the wall?",
+    "questionNe": "भित्तामा लेखिएको लेख देख्ने राजा को थिए?",
+    "options": [
+      "Nebuchadnezzar",
+      "Belshazzar",
+      "Darius",
+      "Cyrus"
+    ],
+    "optionsNe": [
+      "नबूकदनेसर",
+      "बेलशस्सर",
+      "दारियस",
+      "कोरेश"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the first martyr of the Christian church?",
+    "questionNe": "ख्रीष्टियन मण्डलीका पहिलो सहिद को थिए?",
+    "options": [
+      "James",
+      "Peter",
+      "Stephen",
+      "Paul"
+    ],
+    "optionsNe": [
+      "याकूब",
+      "पत्रुस",
+      "स्तिफनस",
+      "पावल"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What was Gideon's father's name?",
+    "questionNe": "गिदोनका पिताको नाम के थियो?",
+    "options": [
+      "Joash",
+      "Abner",
+      "Kish",
+      "Jesse"
+    ],
+    "optionsNe": [
+      "योआश",
+      "अबनेर",
+      "कीश",
+      "यिशै"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which judge made a rash vow concerning his daughter?",
+    "questionNe": "कुन न्यायीले आफ्नी छोरीबारे हतारमा भाकल गरे?",
+    "options": [
+      "Samson",
+      "Jephthah",
+      "Ehud",
+      "Othniel"
+    ],
+    "optionsNe": [
+      "शिमशोन",
+      "यिप्तह",
+      "एहुद",
+      "ओत्निएल"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was King Saul's father?",
+    "questionNe": "राजा शाऊलका पिता को थिए?",
+    "options": [
+      "Kish",
+      "Jesse",
+      "Ner",
+      "Abner"
+    ],
+    "optionsNe": [
+      "कीश",
+      "यिशै",
+      "नेर",
+      "अबनेर"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which prophet married Gomer?",
+    "questionNe": "गोमेरसँग विवाह गर्ने भविष्यवक्ता को थिए?",
+    "options": [
+      "Amos",
+      "Hosea",
+      "Joel",
+      "Micah"
+    ],
+    "optionsNe": [
+      "आमोस",
+      "होशे",
+      "योएल",
+      "मीका"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the grandfather of King David?",
+    "questionNe": "राजा दाऊदका हजुरबुबा को थिए?",
+    "options": [
+      "Boaz",
+      "Obed",
+      "Jesse",
+      "Salmon"
+    ],
+    "optionsNe": [
+      "बोअज",
+      "ओबेद",
+      "यिशै",
+      "सल्मोन"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many years did Israel wander in the wilderness?",
+    "questionNe": "इस्राएलीहरू मरुभूमिमा कति वर्ष भौंतारिए?",
+    "options": [
+      "30",
+      "38",
+      "40",
+      "50"
+    ],
+    "optionsNe": [
+      "३०",
+      "३८",
+      "४०",
+      "५०"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who was the commander of King David's army?",
+    "questionNe": "राजा दाऊदको सेनाका प्रमुख को थिए?",
+    "options": [
+      "Abner",
+      "Joab",
+      "Benaiah",
+      "Amasa"
+    ],
+    "optionsNe": [
+      "अबनेर",
+      "योआब",
+      "बेनायाह",
+      "अमासा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What was the name of the high priest who raised Samuel?",
+    "questionNe": "शमूएललाई हुर्काउने प्रधान पूजाहारीको नाम के थियो?",
+    "options": [
+      "Abiathar",
+      "Eli",
+      "Aaron",
+      "Phinehas"
+    ],
+    "optionsNe": [
+      "अबियातार",
+      "एली",
+      "हारून",
+      "फिनहास"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which king found the Book of the Law in the temple?",
+    "questionNe": "मन्दिरमा व्यवस्थाको पुस्तक फेला पार्ने राजा को थिए?",
+    "options": [
+      "Josiah",
+      "Hezekiah",
+      "Manasseh",
+      "Amon"
+    ],
+    "optionsNe": [
+      "योशियाह",
+      "हिजकिया",
+      "मनश्शे",
+      "आमोन"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the cupbearer that rebuilt Jerusalem's walls?",
+    "questionNe": "यरूशलेमको पर्खाल पुनर्निर्माण गर्ने पियाला बोक्ने व्यक्ति को थिए?",
+    "options": [
+      "Ezra",
+      "Nehemiah",
+      "Zerubbabel",
+      "Mordecai"
+    ],
+    "optionsNe": [
+      "एज्रा",
+      "नहेम्याह",
+      "जरुबाबेल",
+      "मोर्दकै"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What was the name of Esther's cousin?",
+    "questionNe": "एस्तरका काकाको छोराको नाम के थियो?",
+    "options": [
+      "Haman",
+      "Mordecai",
+      "Ezra",
+      "Nehemiah"
+    ],
+    "optionsNe": [
+      "हामान",
+      "मोर्दकै",
+      "एज्रा",
+      "नहेम्याह"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was thrown from a window and died, then revived by Paul?",
+    "questionNe": "झ्यालबाट खसेर मरेका र पावलद्वारा जीवित बनाइएका व्यक्ति को थिए?",
+    "options": [
+      "Tychicus",
+      "Eutychus",
+      "Silas",
+      "Timothy"
+    ],
+    "optionsNe": [
+      "तुखिकुस",
+      "युतुखुस",
+      "सिलास",
+      "तिमोथी"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which king's leprosy began after entering the temple unlawfully?",
+    "questionNe": "अनधिकृत रूपमा मन्दिरमा प्रवेश गरेपछि कुष्ठरोग लागेका राजा को थिए?",
+    "options": [
+      "Uzziah",
+      "Ahaz",
+      "Ahab",
+      "Jehoram"
+    ],
+    "optionsNe": [
+      "उज्जियाह",
+      "आहाज",
+      "आहाब",
+      "यहोराम"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the mother of King Lemuel mentioned in Proverbs?",
+    "questionNe": "हितोपदेशमा उल्लेखित राजा लेमूएलकी आमा को थिइन्?",
+    "options": [
+      "Unnamed",
+      "Bathsheba",
+      "Naamah",
+      "Abigail"
+    ],
+    "optionsNe": [
+      "नाम नखुलाइएको",
+      "बतशेबा",
+      "नामा",
+      "अबीगैल"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was the name of the giant killed by Jonathan?",
+    "questionNe": "योनाथानले मारेको विशालकायको नाम के थियो?",
+    "options": [
+      "Goliath",
+      "Lahmi",
+      "Unnamed Philistine",
+      "Ishbi-Benob"
+    ],
+    "optionsNe": [
+      "गोलियाथ",
+      "लहमी",
+      "नाम नखुलेको पलिश्ती",
+      "इश्बी-बेनोब"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which apostle was a physician?",
+    "questionNe": "कुन प्रेरित चिकित्सक थिए?",
+    "options": [
+      "Luke",
+      "Mark",
+      "Barnabas",
+      "Silas"
+    ],
+    "optionsNe": [
+      "लूका",
+      "मर्कूस",
+      "बर्नाबास",
+      "सिलास"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who replaced Judas Iscariot among the Twelve?",
+    "questionNe": "यहूदा इस्करियोतीको स्थान कसले लिए?",
+    "options": [
+      "Matthias",
+      "Barnabas",
+      "Paul",
+      "Silas"
+    ],
+    "optionsNe": [
+      "मत्तियास",
+      "बर्नाबास",
+      "पावल",
+      "सिलास"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which prophet saw a valley of dry bones?",
+    "questionNe": "सुक्खा हड्डीहरूको उपत्यका देख्ने भविष्यवक्ता को थिए?",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel"
+    ],
+    "optionsNe": [
+      "यशैया",
+      "यर्मिया",
+      "इजकिएल",
+      "दानियल"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who was the father of John Mark?",
+    "questionNe": "यूहन्ना मर्कूसका पिता को थिए?",
+    "options": [
+      "Barnabas",
+      "Unknown",
+      "Zebedee",
+      "Alphaeus"
+    ],
+    "optionsNe": [
+      "बर्नाबास",
+      "अज्ञात",
+      "जब्दी",
+      "अल्फैयस"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which king was struck dead after accepting worship as a god?",
+    "questionNe": "देवता जस्तो पूजा स्वीकार गरेपछि मारिएका राजा को थिए?",
+    "options": [
+      "Herod Agrippa I",
+      "Herod Antipas",
+      "Caesar",
+      "Pilate"
+    ],
+    "optionsNe": [
+      "हेरोद अग्रिप्पा प्रथम",
+      "हेरोद अन्तिपास",
+      "सिजर",
+      "पिलातस"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who interpreted the writing 'Mene Mene Tekel Upharsin'?",
+    "questionNe": "'मेने मेने तेकेल उपार्सिन' लेखको अर्थ कसले बताए?",
+    "options": [
+      "Ezra",
+      "Daniel",
+      "Jeremiah",
+      "Nehemiah"
+    ],
+    "optionsNe": [
+      "एज्रा",
+      "दानियल",
+      "यर्मिया",
+      "नहेम्याह"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which woman became the wife of Boaz?",
+    "questionNe": "बोअजकी पत्नी बन्ने महिला को थिइन्?",
+    "options": [
+      "Naomi",
+      "Ruth",
+      "Orpah",
+      "Deborah"
+    ],
+    "optionsNe": [
+      "नाओमी",
+      "रूथ",
+      "ओर्पा",
+      "देबोरा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the father of Methuselah?",
+    "questionNe": "मतूशेलहका पिता को थिए?",
+    "options": [
+      "Enoch",
+      "Lamech",
+      "Seth",
+      "Noah"
+    ],
+    "optionsNe": [
+      "हनोक",
+      "लेमेक",
+      "शेथ",
+      "नोआ"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was the name of the servant healed by Elisha from leprosy?",
+    "questionNe": "एलीशाद्वारा कुष्ठरोगबाट निको पारिएका सेवक को थिए?",
+    "options": [
+      "Naaman",
+      "Gehazi",
+      "Joash",
+      "Hazael"
+    ],
+    "optionsNe": [
+      "नामान",
+      "गेहाजी",
+      "योआश",
+      "हजाएल"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which disciple doubted Jesus' resurrection until seeing Him?",
+    "questionNe": "येशूको पुनरुत्थान नदेखेसम्म शंका गर्ने चेला को थिए?",
+    "options": [
+      "Thomas",
+      "Peter",
+      "Andrew",
+      "Philip"
+    ],
+    "optionsNe": [
+      "थोमा",
+      "पत्रुस",
+      "अन्द्रियास",
+      "फिलिप"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the father of King Solomon?",
+    "questionNe": "राजा सोलोमनका पिता को थिए?",
+    "options": [
+      "David",
+      "Saul",
+      "Jesse",
+      "Samuel"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "शाऊल",
+      "यिशै",
+      "शमूएल"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which prophet confronted King David after his sin with Bathsheba?",
+    "questionNe": "बतशेबासँगको पापपछि दाऊदलाई सामना गर्ने भविष्यवक्ता को थिए?",
+    "options": [
+      "Nathan",
+      "Gad",
+      "Samuel",
+      "Elijah"
+    ],
+    "optionsNe": [
+      "नाथान",
+      "गाद",
+      "शमूएल",
+      "एलिया"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the Roman governor who sentenced Jesus?",
+    "questionNe": "येशूलाई सजाय सुनाउने रोमी शासक को थिए?",
+    "options": [
+      "Pilate",
+      "Felix",
+      "Festus",
+      "Agrippa"
+    ],
+    "optionsNe": [
+      "पिलातस",
+      "फेलिक्स",
+      "फेस्टस",
+      "अग्रिप्पा"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which book follows the Gospel of John?",
+    "questionNe": "यूहन्नाको सुसमाचारपछि कुन पुस्तक आउँछ?",
+    "options": [
+      "Romans",
+      "Acts",
+      "Hebrews",
+      "James"
+    ],
+    "optionsNe": [
+      "रोमी",
+      "प्रेरित",
+      "हिब्रू",
+      "याकूब"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the mother of John the Baptist?",
+    "questionNe": "बप्तिस्मा दिने यूहन्नाकी आमा को थिइन्?",
+    "options": [
+      "Elizabeth",
+      "Mary",
+      "Martha",
+      "Anna"
+    ],
+    "optionsNe": [
+      "एलिजाबेथ",
+      "मरियम",
+      "मार्था",
+      "अन्ना"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was the name of Noah's father?",
+    "questionNe": "नोआका पिताको नाम के थियो?",
+    "options": [
+      "Lamech",
+      "Enoch",
+      "Methuselah",
+      "Jared"
+    ],
+    "optionsNe": [
+      "लेमेक",
+      "हनोक",
+      "मतूशेलह",
+      "यारेद"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the king of Salem and priest of God Most High?",
+    "questionNe": "सालेमका राजा तथा सर्वोच्च परमेश्वरका पूजाहारी को थिए?",
+    "options": [
+      "Melchizedek",
+      "Abimelech",
+      "Balak",
+      "Jethro"
+    ],
+    "optionsNe": [
+      "मेल्किसेदेक",
+      "अबीमेलेक",
+      "बालाक",
+      "यित्रो"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which apostle wrote Revelation?",
+    "questionNe": "प्रकाशको पुस्तक कुन प्रेरितले लेखे?",
+    "options": [
+      "John",
+      "Peter",
+      "Paul",
+      "James"
+    ],
+    "optionsNe": [
+      "यूहन्ना",
+      "पत्रुस",
+      "पावल",
+      "याकूब"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the father-in-law of Moses?",
+    "questionNe": "मोशाका ससुराको नाम के थियो?",
+    "options": [
+      "Jethro",
+      "Laban",
+      "Eli",
+      "Kish"
+    ],
+    "optionsNe": [
+      "यित्रो",
+      "लाबान",
+      "एली",
+      "कीश"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which prophet was taken to heaven in a whirlwind?",
+    "questionNe": "भँवरमा स्वर्ग लगिएका भविष्यवक्ता को थिए?",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "optionsNe": [
+      "एलिया",
+      "एलीशा",
+      "यशैया",
+      "यर्मिया"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was the name of Lazarus' sister who sat at Jesus' feet?",
+    "questionNe": "लाजरसकी येशूका चरणमा बस्ने बहिनी को थिइन्?",
+    "options": [
+      "Mary",
+      "Martha",
+      "Salome",
+      "Joanna"
+    ],
+    "optionsNe": [
+      "मरियम",
+      "मार्था",
+      "सलोमी",
+      "योअन्ना"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the first murderer mentioned in the Bible?",
+    "questionNe": "बाइबलमा उल्लेख भएको पहिलो हत्यारा को थियो?",
+    "options": [
+      "Cain",
+      "Lamech",
+      "Esau",
+      "Nimrod"
+    ],
+    "optionsNe": [
+      "काइन",
+      "लेमेक",
+      "एसाव",
+      "निम्रोद"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which disciple was known as the son of Alphaeus?",
+    "questionNe": "अल्फैयसको छोरा भनेर चिनिने चेला को थिए?",
+    "options": [
+      "James",
+      "John",
+      "Peter",
+      "Andrew"
+    ],
+    "optionsNe": [
+      "याकूब",
+      "यूहन्ना",
+      "पत्रुस",
+      "अन्द्रियास"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who buried Jesus in his own new tomb?",
+    "questionNe": "येशूलाई आफ्नै नयाँ चिहानमा गाड्ने व्यक्ति को थिए?",
+    "options": [
+      "Joseph of Arimathea",
+      "Nicodemus",
+      "Peter",
+      "John"
+    ],
+    "optionsNe": [
+      "अरिमथियाका यूसुफ",
+      "निकोदेमस",
+      "पत्रुस",
+      "यूहन्ना"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was the name of the mountain where Moses received the Law?",
+    "questionNe": "मोशाले व्यवस्था पाएको पर्वतको नाम के थियो?",
+    "options": [
+      "Sinai",
+      "Carmel",
+      "Zion",
+      "Hermon"
+    ],
+    "optionsNe": [
+      "सिनै",
+      "कर्मेल",
+      "सियोन",
+      "हेर्मोन"
+    ],
+    "correctIndex": 0
+  }
+]

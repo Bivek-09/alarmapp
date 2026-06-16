@@ -1,0 +1,937 @@
+[
+  {
+    "question": "How many books are in the Bible?",
+    "questionNe": "बाइबलमा कति वटा पुस्तक छन्?",
+    "options": [
+      "66",
+      "72",
+      "50",
+      "40"
+    ],
+    "optionsNe": [
+      "६६",
+      "७२",
+      "५०",
+      "४०"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the first man created?",
+    "questionNe": "सृष्टि गरिएका पहिलो मानिस को थिए?",
+    "options": [
+      "Noah",
+      "Abraham",
+      "Adam",
+      "Moses"
+    ],
+    "optionsNe": [
+      "नोआ",
+      "अब्राहाम",
+      "आदम",
+      "मोशा"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who built the ark?",
+    "questionNe": "जहाज कसले बनाए?",
+    "options": [
+      "David",
+      "Noah",
+      "Solomon",
+      "Jonah"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "नोआ",
+      "सोलोमन",
+      "योना"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the first book of the Bible?",
+    "questionNe": "बाइबलको पहिलो पुस्तक कुन हो?",
+    "options": [
+      "Exodus",
+      "Matthew",
+      "Genesis",
+      "Revelation"
+    ],
+    "optionsNe": [
+      "प्रस्थान",
+      "मत्ती",
+      "उत्पत्ति",
+      "प्रकाश"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who was thrown into the lions' den?",
+    "questionNe": "सिंहको खोरमा कसलाई फालिएको थियो?",
+    "options": [
+      "Daniel",
+      "Joseph",
+      "Peter",
+      "Samson"
+    ],
+    "optionsNe": [
+      "दानियल",
+      "यूसुफ",
+      "पत्रुस",
+      "शिमशोन"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who created the heavens and the earth?",
+    "questionNe": "आकाश र पृथ्वी कसले सृष्टि गर्नुभयो?",
+    "options": [
+      "Moses",
+      "God",
+      "David",
+      "Paul"
+    ],
+    "optionsNe": [
+      "मोशा",
+      "परमेश्वर",
+      "दाऊद",
+      "पावल"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the first woman?",
+    "questionNe": "पहिलो महिला को थिइन्?",
+    "options": [
+      "Sarah",
+      "Mary",
+      "Eve",
+      "Ruth"
+    ],
+    "optionsNe": [
+      "सारा",
+      "मरियम",
+      "हव्वा",
+      "रूथ"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who led the Israelites out of Egypt?",
+    "questionNe": "इस्राएलीहरूलाई मिश्रबाट बाहिर कसले ल्याए?",
+    "options": [
+      "Joshua",
+      "Moses",
+      "Aaron",
+      "David"
+    ],
+    "optionsNe": [
+      "यहोशू",
+      "मोशा",
+      "हारून",
+      "दाऊद"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who received the Ten Commandments?",
+    "questionNe": "दश आज्ञा कसले प्राप्त गरे?",
+    "options": [
+      "Moses",
+      "Peter",
+      "Abraham",
+      "Paul"
+    ],
+    "optionsNe": [
+      "मोशा",
+      "पत्रुस",
+      "अब्राहाम",
+      "पावल"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who defeated Goliath?",
+    "questionNe": "गोलियाथलाई कसले हराए?",
+    "options": [
+      "David",
+      "Saul",
+      "Samuel",
+      "Solomon"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "शाऊल",
+      "शमूएल",
+      "सोलोमन"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was swallowed by a big fish?",
+    "questionNe": "ठूलो माछाले कसलाई निलेको थियो?",
+    "options": [
+      "Jonah",
+      "Peter",
+      "John",
+      "James"
+    ],
+    "optionsNe": [
+      "योना",
+      "पत्रुस",
+      "यूहन्ना",
+      "याकूब"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was Jesus' mother?",
+    "questionNe": "येशूकी आमा को हुनुहुन्थ्यो?",
+    "options": [
+      "Martha",
+      "Mary",
+      "Ruth",
+      "Sarah"
+    ],
+    "optionsNe": [
+      "मार्था",
+      "मरियम",
+      "रूथ",
+      "सारा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "In which city was Jesus born?",
+    "questionNe": "येशू कुन सहरमा जन्मनुभयो?",
+    "options": [
+      "Jerusalem",
+      "Nazareth",
+      "Bethlehem",
+      "Capernaum"
+    ],
+    "optionsNe": [
+      "यरूशलेम",
+      "नासरत",
+      "बेथलेहेम",
+      "कफरनहूम"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who baptized Jesus?",
+    "questionNe": "येशूलाई बप्तिस्मा कसले दिए?",
+    "options": [
+      "Peter",
+      "John the Baptist",
+      "Paul",
+      "Andrew"
+    ],
+    "optionsNe": [
+      "पत्रुस",
+      "बप्तिस्मा दिने यूहन्ना",
+      "पावल",
+      "अन्द्रियास"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many disciples did Jesus choose?",
+    "questionNe": "येशूले कति जना चेलाहरू छान्नुभयो?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "optionsNe": [
+      "१०",
+      "११",
+      "१२",
+      "१३"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who walked on water with Jesus?",
+    "questionNe": "येशूसँग पानीमाथि को हिँडे?",
+    "options": [
+      "John",
+      "Peter",
+      "James",
+      "Matthew"
+    ],
+    "optionsNe": [
+      "यूहन्ना",
+      "पत्रुस",
+      "याकूब",
+      "मत्ती"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who betrayed Jesus?",
+    "questionNe": "येशूलाई कसले धोका दिए?",
+    "options": [
+      "Peter",
+      "John",
+      "Judas",
+      "Thomas"
+    ],
+    "optionsNe": [
+      "पत्रुस",
+      "यूहन्ना",
+      "यहूदा",
+      "थोमा"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who denied Jesus three times?",
+    "questionNe": "येशूलाई तीन पटक कसले इन्कार गरे?",
+    "options": [
+      "Peter",
+      "Paul",
+      "Andrew",
+      "Philip"
+    ],
+    "optionsNe": [
+      "पत्रुस",
+      "पावल",
+      "अन्द्रियास",
+      "फिलिप"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "On what day did Jesus rise again?",
+    "questionNe": "येशू कुन दिन पुनरुत्थान हुनुभयो?",
+    "options": [
+      "First day",
+      "Second day",
+      "Third day",
+      "Fourth day"
+    ],
+    "optionsNe": [
+      "पहिलो दिन",
+      "दोस्रो दिन",
+      "तेस्रो दिन",
+      "चौथो दिन"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who was known as the strongest man in the Bible?",
+    "questionNe": "बाइबलमा सबैभन्दा बलियो मानिस को थिए?",
+    "options": [
+      "David",
+      "Samson",
+      "Saul",
+      "Joshua"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "शिमशोन",
+      "शाऊल",
+      "यहोशू"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was Samson's wife?",
+    "questionNe": "शिमशोनलाई धोका दिने महिला को थिइन्?",
+    "options": [
+      "Ruth",
+      "Esther",
+      "Delilah",
+      "Mary"
+    ],
+    "optionsNe": [
+      "रूथ",
+      "एस्तर",
+      "दलिला",
+      "मरियम"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who became king after David?",
+    "questionNe": "दाऊदपछि राजा को बने?",
+    "options": [
+      "Saul",
+      "Samuel",
+      "Solomon",
+      "Josiah"
+    ],
+    "optionsNe": [
+      "शाऊल",
+      "शमूएल",
+      "सोलोमन",
+      "योशियाह"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who built the temple in Jerusalem?",
+    "questionNe": "यरूशलेममा मन्दिर कसले बनाए?",
+    "options": [
+      "David",
+      "Solomon",
+      "Moses",
+      "Joshua"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "सोलोमन",
+      "मोशा",
+      "यहोशू"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who interpreted dreams in Egypt?",
+    "questionNe": "मिश्रमा सपनाको अर्थ कसले बताए?",
+    "options": [
+      "Joseph",
+      "Jacob",
+      "Aaron",
+      "Isaac"
+    ],
+    "optionsNe": [
+      "यूसुफ",
+      "याकूब",
+      "हारून",
+      "इसहाक"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What was Joseph's coat known for?",
+    "questionNe": "यूसुफको कोट कस्तो थियो?",
+    "options": [
+      "Golden",
+      "Colorful",
+      "White",
+      "Black"
+    ],
+    "optionsNe": [
+      "सुनौलो",
+      "रंगीन",
+      "सेतो",
+      "कालो"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was Abraham's wife?",
+    "questionNe": "अब्राहामकी पत्नी को थिइन्?",
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Rachel",
+      "Leah"
+    ],
+    "optionsNe": [
+      "सारा",
+      "रिबेका",
+      "राहेल",
+      "लेआ"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was Isaac's father?",
+    "questionNe": "इसहाकका पिता को थिए?",
+    "options": [
+      "Jacob",
+      "Abraham",
+      "Joseph",
+      "Moses"
+    ],
+    "optionsNe": [
+      "याकूब",
+      "अब्राहाम",
+      "यूसुफ",
+      "मोशा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who wrestled with an angel?",
+    "questionNe": "स्वर्गदूतसँग कुस्ती कसले खेले?",
+    "options": [
+      "Jacob",
+      "Joseph",
+      "David",
+      "Noah"
+    ],
+    "optionsNe": [
+      "याकूब",
+      "यूसुफ",
+      "दाऊद",
+      "नोआ"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What did Jesus feed 5000 people with?",
+    "questionNe": "येशूले ५००० जनालाई केद्वारा खुवाउनुभयो?",
+    "options": [
+      "5 loaves and 2 fish",
+      "10 loaves",
+      "Rice",
+      "Fruit"
+    ],
+    "optionsNe": [
+      "५ रोटी र २ माछा",
+      "१० रोटी",
+      "चामल",
+      "फलफूल"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who climbed a tree to see Jesus?",
+    "questionNe": "येशूलाई हेर्न रूखमा को चढे?",
+    "options": [
+      "Thomas",
+      "Zacchaeus",
+      "Philip",
+      "Andrew"
+    ],
+    "optionsNe": [
+      "थोमा",
+      "जक्कैयस",
+      "फिलिप",
+      "अन्द्रियास"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was the first king of Israel?",
+    "questionNe": "इस्राएलका पहिलो राजा को थिए?",
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Samuel"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "शाऊल",
+      "सोलोमन",
+      "शमूएल"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who wrote many Psalms?",
+    "questionNe": "धेरै भजनहरू कसले लेखे?",
+    "options": [
+      "David",
+      "Moses",
+      "Paul",
+      "Peter"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "मोशा",
+      "पावल",
+      "पत्रुस"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was thrown into prison but became a ruler in Egypt?",
+    "questionNe": "जेलमा परेर पछि मिश्रको शासक को बने?",
+    "options": [
+      "Joseph",
+      "Daniel",
+      "Moses",
+      "Joshua"
+    ],
+    "optionsNe": [
+      "यूसुफ",
+      "दानियल",
+      "मोशा",
+      "यहोशू"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was Jesus' earthly father?",
+    "questionNe": "येशूका पृथ्वीका पिता को थिए?",
+    "options": [
+      "Joseph",
+      "Peter",
+      "John",
+      "James"
+    ],
+    "optionsNe": [
+      "यूसुफ",
+      "पत्रुस",
+      "यूहन्ना",
+      "याकूब"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the last book of the Bible?",
+    "questionNe": "बाइबलको अन्तिम पुस्तक कुन हो?",
+    "options": [
+      "Jude",
+      "Revelation",
+      "Acts",
+      "Romans"
+    ],
+    "optionsNe": [
+      "यहूदा",
+      "प्रकाश",
+      "प्रेरित",
+      "रोमी"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who saw a burning bush?",
+    "questionNe": "जलिरहेको झाडी कसले देखे?",
+    "options": [
+      "Moses",
+      "Aaron",
+      "David",
+      "Joshua"
+    ],
+    "optionsNe": [
+      "मोशा",
+      "हारून",
+      "दाऊद",
+      "यहोशू"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What animal spoke to Balaam?",
+    "questionNe": "बलामसँग कुन जनावरले कुरा गर्‍यो?",
+    "options": [
+      "Horse",
+      "Donkey",
+      "Camel",
+      "Lion"
+    ],
+    "optionsNe": [
+      "घोडा",
+      "गधा",
+      "ऊँट",
+      "सिंह"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was placed in a basket on the Nile River?",
+    "questionNe": "नाइल नदीमा टोकरीमा कसलाई राखिएको थियो?",
+    "options": [
+      "Samuel",
+      "Moses",
+      "Joseph",
+      "David"
+    ],
+    "optionsNe": [
+      "शमूएल",
+      "मोशा",
+      "यूसुफ",
+      "दाऊद"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who anointed David as king?",
+    "questionNe": "दाऊदलाई राजाको रूपमा कसले अभिषेक गरे?",
+    "options": [
+      "Samuel",
+      "Saul",
+      "Nathan",
+      "Elijah"
+    ],
+    "optionsNe": [
+      "शमूएल",
+      "शाऊल",
+      "नाथान",
+      "एलिया"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was thrown into a fiery furnace?",
+    "questionNe": "आगोको भट्टीमा को फालिएका थिए?",
+    "options": [
+      "Three Hebrew men",
+      "Peter",
+      "Paul",
+      "John"
+    ],
+    "optionsNe": [
+      "तीन हिब्रू युवक",
+      "पत्रुस",
+      "पावल",
+      "यूहन्ना"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was a tax collector and became a disciple?",
+    "questionNe": "कर उठाउने व्यक्ति भएर चेला बनेका को थिए?",
+    "options": [
+      "Matthew",
+      "James",
+      "Philip",
+      "Thomas"
+    ],
+    "optionsNe": [
+      "मत्ती",
+      "याकूब",
+      "फिलिप",
+      "थोमा"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who saw Jesus on the road to Damascus?",
+    "questionNe": "दमास्कस जाने बाटोमा येशूलाई कसले देखे?",
+    "options": [
+      "Paul",
+      "Peter",
+      "John",
+      "Andrew"
+    ],
+    "optionsNe": [
+      "पावल",
+      "पत्रुस",
+      "यूहन्ना",
+      "अन्द्रियास"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the wisest king in the Bible?",
+    "questionNe": "बाइबलका सबैभन्दा बुद्धिमान राजा को थिए?",
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Hezekiah"
+    ],
+    "optionsNe": [
+      "दाऊद",
+      "शाऊल",
+      "सोलोमन",
+      "हिजकियाह"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "What did Jesus turn water into?",
+    "questionNe": "येशूले पानीलाई केमा परिवर्तन गर्नुभयो?",
+    "options": [
+      "Milk",
+      "Juice",
+      "Wine",
+      "Oil"
+    ],
+    "optionsNe": [
+      "दूध",
+      "जुस",
+      "दाखमद्य",
+      "तेल"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who helped baby Jesus by being his earthly mother?",
+    "questionNe": "बालक येशूकी आमा को थिइन्?",
+    "options": [
+      "Mary",
+      "Martha",
+      "Elizabeth",
+      "Sarah"
+    ],
+    "optionsNe": [
+      "मरियम",
+      "मार्था",
+      "एलिजाबेथ",
+      "सारा"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who parted the Red Sea?",
+    "questionNe": "लाल समुद्र कसले विभाजन गरे?",
+    "options": [
+      "Joshua",
+      "Moses",
+      "Aaron",
+      "David"
+    ],
+    "optionsNe": [
+      "यहोशू",
+      "मोशा",
+      "हारून",
+      "दाऊद"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "How many days and nights did it rain during the flood?",
+    "questionNe": "जलप्रलयको समयमा कति दिन र रात पानी पर्‍यो?",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "optionsNe": [
+      "२०",
+      "३०",
+      "४०",
+      "५०"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who was known as the beloved disciple?",
+    "questionNe": "प्रिय चेलाको रूपमा को चिनिन्थे?",
+    "options": [
+      "Peter",
+      "John",
+      "James",
+      "Matthew"
+    ],
+    "optionsNe": [
+      "पत्रुस",
+      "यूहन्ना",
+      "याकूब",
+      "मत्ती"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Who was Timothy's mentor?",
+    "questionNe": "तिमोथीका गुरु को थिए?",
+    "options": [
+      "Paul",
+      "Peter",
+      "John",
+      "Luke"
+    ],
+    "optionsNe": [
+      "पावल",
+      "पत्रुस",
+      "यूहन्ना",
+      "लूका"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the first Christian martyr?",
+    "questionNe": "पहिलो ख्रीष्टियन सहिद को थिए?",
+    "options": [
+      "Stephen",
+      "Paul",
+      "Peter",
+      "Barnabas"
+    ],
+    "optionsNe": [
+      "स्तिफनस",
+      "पावल",
+      "पत्रुस",
+      "बर्नाबास"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who wrote the book of Acts?",
+    "questionNe": "प्रेरितको काम पुस्तक कसले लेखे?",
+    "options": [
+      "Luke",
+      "Paul",
+      "Peter",
+      "John"
+    ],
+    "optionsNe": [
+      "लूका",
+      "पावल",
+      "पत्रुस",
+      "यूहन्ना"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the father of John the Baptist?",
+    "questionNe": "बप्तिस्मा दिने यूहन्नाका पिता को थिए?",
+    "options": [
+      "Zechariah",
+      "Joseph",
+      "Jacob",
+      "Andrew"
+    ],
+    "optionsNe": [
+      "जकरिया",
+      "यूसुफ",
+      "याकूब",
+      "अन्द्रियास"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was the queen that saved her people?",
+    "questionNe": "आफ्ना मानिसहरूलाई बचाउने रानी को थिइन्?",
+    "options": [
+      "Ruth",
+      "Esther",
+      "Mary",
+      "Deborah"
+    ],
+    "optionsNe": [
+      "रूथ",
+      "एस्तर",
+      "मरियम",
+      "देबोरा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the shortest verse in the Bible?",
+    "questionNe": "बाइबलको सबैभन्दा छोटो पद कुन हो?",
+    "options": [
+      "Jesus wept",
+      "God is love",
+      "Pray always",
+      "Fear not"
+    ],
+    "optionsNe": [
+      "येशू रुनुभयो",
+      "परमेश्वर प्रेम हुनुहुन्छ",
+      "सधैं प्रार्थना गर",
+      "नडराऊ"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who was Jesus' cousin who prepared the way for Him?",
+    "questionNe": "येशूका लागि बाटो तयार गर्ने उहाँका आफन्त को थिए?",
+    "options": [
+      "John the Baptist",
+      "Peter",
+      "Paul",
+      "Thomas"
+    ],
+    "optionsNe": [
+      "बप्तिस्मा दिने यूहन्ना",
+      "पत्रुस",
+      "पावल",
+      "थोमा"
+    ],
+    "correctIndex": 0
+  }
+]
